@@ -1,10 +1,12 @@
 ## Hi there 👋 I’m Rahul Verma
 
-🎓 Final-year **Computer Science with AI** student  
-💻 Interested in **Web Development**  
-🌱 Currently learning and improving my skills in **HTML, CSS, and JavaScript**  
-🚀 Enjoy building clean, responsive web interfaces and small projects  
-🤝 Open to collaborating on beginner-friendly and learning-focused projects  
+👨‍💻 About Me!
+🌱 I’m currently learning React.js, Node.js, and diving deeper into backend development
+💬 Ask me about DSA, DBMS, and Full Stack Development
+📢 Reach out at: rahul.verma.ai377@gmail.com
+🧠 I enjoy helping peers with DSA daily
+⚡ Fun fact: I like solving real-world problems with clean code and a bit of caffeine ☕
+🛠️ Side Projects: Always building something new on weekends 
 
 📫 How to reach me:  
 - GitHub: @rahulverma307  
