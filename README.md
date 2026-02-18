@@ -10,6 +10,6 @@
 🛠️ Side Projects: Always building something new on weekends .
 
 📫 How to reach me:  
-- GitHub:rahul.verma.ai377@gmail.com
+- Email:rahul.verma.ai377@gmail.com
 
 ⚡ Fun fact: I enjoy learning by building real projects and experimenting with code.
